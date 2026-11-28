@@ -1,0 +1,259 @@
+{
+  "slug": "2026-12",
+  "issue_number": 1,
+  "date_label": "דצמבר 2026",
+  "period": "דצמבר 2025 – נובמבר 2026",
+  "teaser": "NAL-NL3 כבר כאן, AI מרחבי במכשירי שמיעה, Notch therapy לטינטון ועוד – 15 מחקרים נבחרים מהשנה האחרונה, בעברית.",
+  "intro": "ברוכים הבאים לגיליון הראשון של תדר. סרקנו את כל מה שפורסם בשנה האחרונה בג'ורנלים המובילים באודיולוגיה, ובחרנו 15 מחקרים שהכי רלוונטיים לעבודה היומיומית עם מכשירי שמיעה. לכל מאמר תמצאו תקציר קצר, האם הממצאים מובהקים, ושורה אחת: מה זה אומר לקליניקה. הגיליון הזה מכסה שנה שלמה, ומעכשיו נתעדכן אחת לשישה שבועות.",
+  "highlights": [
+    "NAL-NL3: דור חדש של נוסחת ההתאמה",
+    "חוסר gain בהיי-אנד פוגע בתועלת המדווחת",
+    "Notch therapy לטינטון? הגברה רגילה מנצחת"
+  ],
+  "whatsapp_caption": "🎧 *תדר* | גיליון 1 · דצמבר 2026\nסקירת המחקר החדשה לצוותי מכשירי השמיעה של Optical Center 👂\n\n• NAL-NL3 – מה משתנה בהתאמה\n• Spatial AI במכשירי שמיעה – כמה זה באמת עובד?\n• Notch therapy לטינטון – מה מצא ה-RCT\n\n15 מחקרים נבחרים, בעברית, עם שורה לקליניקה לכל אחד.",
+  "sections": [
+    {
+      "id": "fitting",
+      "title": "התאמה ואימות",
+      "articles": [
+        {
+          "title_he": "NAL-NL3: הדור הבא של נוסחת ההתאמה",
+          "title_en": "The NAL-NL3 Prescription",
+          "journal": "International Journal of Audiology",
+          "date": "אוקטובר 2026",
+          "study_type": "פיתוח ומידול + ניסוי קליני",
+          "significance": "significant",
+          "summary": "NAL פיתחו את NAL-NL3 על בסיס משוב קליני ומעל מיליון רשומות התאמה אמיתיות, שהראו שקלינאים סוטים באופן שיטתי מה-targets של NAL-NL2. בהשוואה ל-NAL-NL2, ה-gain יורד מתחת ל-500 Hz ומעל 6 kHz, ועולה מעט בטווח 1–4 kHz, וה-compression ratios נשמרים בטווח סביר. במידול נמצא שיפור מובהק ב-predicted intelligibility וירידה מובהקת ב-sharpness, בלי לחרוג מ-loudness נורמלי. קלינאים שניסו את הנוסחה בקליניקה דיווחו שההתאמה קלה יותר ודורשת פחות fine-tuning.",
+          "clinic": "כשהיצרנים יטמיעו את NAL-NL3 בתוכנות ההתאמה, צפו ל-targets עם פחות בסים ופחות היי-אנד, ופחות תיקונים ידניים. כדאי לחזור לבדוק את ה-REM templates.",
+          "url": "https://doi.org/10.1080/14992027.2026.2743347",
+          "link_type": "abstract"
+        },
+        {
+          "title_he": "NAL-NL3 Comfort in Noise: פחות gain ברעש, בלי לפגוע בהבנה",
+          "title_en": "A new approach to hearing aid gain prescription for listening in noise: the NAL-NL3 Comfort in Noise Module",
+          "journal": "International Journal of Audiology",
+          "date": "ספטמבר 2026",
+          "study_type": "סדרת מחקרי מעבדה + EMA",
+          "significance": "mixed",
+          "summary": "המודול החדש מוריד את ה-gain ברעש באופן סלקטיבי, באמצעות תקרה על ה-loudness הכולל. הנבדקים היו משתמשים ותיקים עם ירידה קלה עד קשה. הוא נבחן גם במעבדה וגם ביום-יום, באמצעות Ecological Momentary Assessment, על מכשירים של כמה יצרנים. ככל שהמודול שוכלל, המשתמשים העדיפו אותו יותר מבחינת נוחות ברעש, ובמעבדה לא נמצאה פגיעה מובהקת בהבנת דיבור ברעש. במקביל פורסם גם מודול Minimal Hearing Loss, לאנשים עם אודיוגרם כמעט תקין וקושי מדווח.",
+          "clinic": "מטופל שמתלונן שרועש לו מדי במסעדה לא בהכרח צריך פחות gain כללי. תוכנית רעש נפרדת עם gain מופחת היא עכשיו גישה מבוססת ראיות.",
+          "url": "https://doi.org/10.1080/14992027.2026.2725523",
+          "link_type": "abstract"
+        },
+        {
+          "title_he": "חוסר הגברה מעל 2 kHz פוגע בתועלת שהמטופל מרגיש",
+          "title_en": "The Effect of Real Ear Target Deviations on SSQ and Speech Intelligibility in a Clinical Population",
+          "journal": "Trends in Hearing",
+          "date": "2026",
+          "study_type": "מחקר קליני רטרוספקטיבי",
+          "significance": "mixed",
+          "summary": "המחקר בדק כמעט 300 מבוגרים: האם סטייה מה-targets של NAL-NL2, כפי שנמדדה ב-REM, מנבאת את התועלת היומיומית שלהם לפי ה-SSQ. סטייה כללית ב-gain לא ניבאה באופן מובהק לא את ה-SSQ ולא את הבנת הדיבור בשקט. לעומת זאת, under-amplification בתדרים הגבוהים פגעה באופן מובהק בשיפור ב-SSQ, אף שלא השפיעה על ציוני הדיבור במעבדה. החוקרים מסיקים שהתאמה מדויקת בטווח 4–8 kHz ממקסמת את התועלת המדווחת.",
+          "clinic": "עוד חיזוק ל-REM: בדיקת דיבור בשקט לא תגלה חוסר בהיי-אנד, אבל המטופל ירגיש אותו בחיים. כדאי לבדוק בעיקר את ה-match מעל 2 kHz.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12816552/",
+          "link_type": "full_text"
+        },
+        {
+          "title_he": "Occlusion, הקול העצמי ותחושת \"הצליל בתוך הראש\"",
+          "title_en": "Relating Sound Externalization, Own-Voice Perception, and Occlusion in Adults With Hearing Aids",
+          "journal": "Ear and Hearing",
+          "date": "יולי 2026",
+          "study_type": "מחקר ניסויי (מדגם קטן)",
+          "significance": "mixed",
+          "summary": "המחקר השווה בין domes סגורים לפתוחים, אצל שומעים תקין ואצל לקויי שמיעה, ובדק externalization (האם הצליל נשמע \"בחוץ\" או \"בתוך הראש\"), טבעיות הקול העצמי ו-occlusion שנמדד ב-REM. ההאזנה עם מכשיר פגעה באופן מובהק ב-externalization לעומת האזנה בלי מכשיר, וה-domes הסגורים פגעו יותר מהפתוחים. אותה מגמה נראתה גם בדירוג הקול העצמי. אבל ברמת הנבדק הבודד, מדידת occlusion אובייקטיבית לא ניבאה באופן מובהק אף אחד מהדירוגים.",
+          "clinic": "מטופל שמתלונן שהצליל \"בתוך הראש\" סובל מבעיה נפרדת מתלונת OVP קלאסית. כדאי לנסות coupling פתוח יותר גם כשמדידת ה-occlusion נראית תקינה.",
+          "url": "https://doi.org/10.1097/AUD.0000000000001870",
+          "link_type": "abstract",
+          "flags": [
+            "small_sample"
+          ]
+        },
+        {
+          "title_he": "השהיית עיבוד קצרה משפרת את הקול העצמי בהתאמה פתוחה",
+          "title_en": "Own-Voice Perception with Different Processing Delays in Open-Fit Hearing Aids",
+          "journal": "Trends in Hearing",
+          "date": "2026",
+          "study_type": "מחקר ניסויי, paired comparison",
+          "significance": "significant",
+          "summary": "בהתאמה פתוחה הצליל הישיר והצליל המעובד מתערבבים ויוצרים comb-filtering, ונוצר צבע \"מתכתי\" לצליל. 24 נבדקים עם ירידה קלה-בינונית השוו, ב-RIC אבטיפוס, השהיות עיבוד של 0.5, 5 ו-10 ms. השהיה של 0.5 ms הועדפה באופן מובהק, וקיבלה דירוגים טובים יותר בטונליות (פחות metallic ו-sharp) ובאיכות הקול העצמי לעומת 10 ms. יכולת spectral ripple discrimination לא ניבאה את ההעדפה.",
+          "clinic": "במטופלים עם open fit שמתלוננים על הקול שלהם, שווה לשקול מכשירים עם latency נמוך, ולא רק להרחיב את ה-vent.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009764/",
+          "link_type": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "טכנולוגיה ועיבוד אותות",
+      "articles": [
+        {
+          "title_he": "Spatial AI: שיפור דרמטי בהבנה ברעש של כמה דוברים?",
+          "title_en": "Spatial AI improves speech intelligibility for hearing aid wearers in challenging multitalker noise",
+          "journal": "International Journal of Audiology",
+          "date": "אוקטובר 2026",
+          "study_type": "RCT כפול-סמיות, pre-registered",
+          "significance": "significant",
+          "summary": "ב-RCT כפול-סמיות השוו את מכשירי Fortell, עם מודל Spatial AI, למכשיר מסחרי עם DNN noise reduction. שני המכשירים כוונו ל-directionality ו-noise reduction מקסימליים. מכשיר ה-Spatial AI הראה שיפור מובהק וגדול מאוד ב-QuickSIN בכל רמות ה-SNR, וכל הנבדקים זיהו יותר מילים. מחקר נוסף של אותה קבוצה, שהשווה את המכשיר למכשירי הדגל של חמשת היצרנים הגדולים, מצא שהמכשיר הועדף כמעט בכל הניסויים.",
+          "clinic": "התוצאות מרשימות, אבל נמדדו בתנאי מעבדה (רעש מכיוון אחד) ועל ידי היצרן עצמו. עדיף לחכות למחקר עצמאי בתנאי יום-יום לפני שממליצים בביטחון.",
+          "url": "https://doi.org/10.1080/14992027.2026.2741760",
+          "link_type": "abstract",
+          "flags": [
+            "industry_funded"
+          ]
+        },
+        {
+          "title_he": "Live Listen באייפון לעומת Remote Mic ייעודי",
+          "title_en": "Speech-in-noise perception with hearing aids using a remote microphone or smartphone accessibility feature: a double-blind randomized crossover trial",
+          "journal": "International Journal of Audiology",
+          "date": "נובמבר 2026",
+          "study_type": "RCT crossover כפול-סמיות",
+          "significance": "significant",
+          "summary": "המחקר השווה הבנת משפטים ברעש קשה בשלושה מצבים: מכשירי שמיעה לבד, מכשירים עם remote microphone ייעודי (EduMic), ומכשירים מחוברים ל-Live Listen באייפון. שני הפתרונות שיפרו את ההבנה באופן מובהק ובשיעור גדול לעומת המכשירים לבד. Live Listen השיג ציונים מעט גבוהים יותר מ-EduMic, אבל ההבדל ביניהם לא היה מובהק. החוקרים מדגישים שאין להסיק מכך שהשניים שקולים.",
+          "clinic": "למטופל שלא מוכן לרכוש remote mic, הפעלת Live Listen באייפון שהוא כבר מחזיק היא פתרון שכדאי להראות לו בקליניקה.",
+          "url": "https://doi.org/10.1080/14992027.2026.2756113",
+          "link_type": "abstract"
+        }
+      ]
+    },
+    {
+      "id": "outcomes",
+      "title": "תוצאות, מועמדות ומודלים של טיפול",
+      "articles": [
+        {
+          "title_he": "מטה-אנליזה של 33 RCTs: מכשירי שמיעה לעומת PSAPs, אפליקציות ופלצבו",
+          "title_en": "Effects of Hearing Devices for Adults With Mild-to-Severe Hearing Loss: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "journal": "Journal of Speech, Language, and Hearing Research",
+          "date": "יוני 2026",
+          "study_type": "סקירה שיטתית ומטה-אנליזה",
+          "significance": "significant",
+          "summary": "הסקירה כללה 33 ניסויים מבוקרים, עם אלפי משתתפים בעלי ירידה קלה עד קשה. מכשירי שמיעה הראו תועלת מובהקת במדדים מדווחים לעומת פלצבו, ויתרון גדול בהשוואות ראש-בראש מול PSAPs, אפליקציות שמיעה בסמארטפון ומכשירי extended-wear. גם ה-PSAPs הראו תועלת בינונית לעומת היעדר טיפול. ההטרוגניות בין המחקרים הייתה גבוהה מאוד, ורוב המדדים היו מדווחים-עצמית, כך שהמסקנות זהירות.",
+          "clinic": "ראיות ברמה הגבוהה ביותר שמכשיר מותאם עדיף על חלופות זולות. זה עוזר בשיחת ייעוץ, וגם מראה שעדיף PSAP מאשר כלום.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274528/",
+          "link_type": "full_text"
+        },
+        {
+          "title_he": "Self-fitting לעומת התאמה מקצועית: מטה-אנליזה",
+          "title_en": "Self-Fitting Versus Professional-Fitting Hearing Aids: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "journal": "Audiology Research",
+          "date": "ספטמבר 2026",
+          "study_type": "סקירה שיטתית ומטה-אנליזה",
+          "significance": "not_significant",
+          "summary": "הסקירה איגדה שבעה RCTs שהשוו מכשירי self-fitting להתאמה מקצועית במבוגרים עם ירידה קלה-בינונית לא מסובכת. לא נמצא הבדל מובהק בתועלת המדווחת, בהבנה ברעש, בשביעות רצון או בהתמדה בשימוש. עם זאת, רמת הוודאות של הראיות נמוכה מאוד, בגלל הטיות, הטרוגניות גבוהה ומספר קטן של מחקרים. החוקרים מגדירים את הממצאים כ-hypothesis-generating בלבד.",
+          "clinic": "\"אין הבדל מובהק\" אינו \"שווה\". זה רלוונטי רק לירידות לא מסובכות, וזה עוד מחזק את הצורך לבדל את הערך המקצועי: REM, ייעוץ ומעקב.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600142/",
+          "link_type": "full_text",
+          "flags": [
+            "lower_tier_journal"
+          ]
+        },
+        {
+          "title_he": "אודיוגרם תקין עם קושי מדווח: מכשיר שמיעה עוזר",
+          "title_en": "Individuals with near-normal audiograms but perceived hearing difficulties can achieve aided outcomes on par with those of peers with mild hearing loss",
+          "journal": "International Journal of Audiology",
+          "date": "מאי 2026",
+          "study_type": "מחקר קליני (פרויקט BEAR, דנמרק)",
+          "significance": "significant",
+          "summary": "המחקר בדק כ-900 משתמשים חדשים במרפאות ציבוריות בדנמרק, שחולקו לפי PTA4: תקין, ירידה קלה וירידה בינונית. לפני הטיפול, ציוני ה-SSQ12 היו דומים בשלוש הקבוצות. אחרי ההתאמה, הקבוצה עם PTA4 תקין השיגה שיפור דומה לקבוצה עם ירידה קלה. החוקרים ממליצים לא לפסול מועמדות רק בגלל אודיוגרם תקין, ולשקלל את הקושי שהמטופל מדווח.",
+          "clinic": "מטופל עם אודיוגרם \"תקין\" שמתלונן על קושי ברעש הוא מועמד לגיטימי ל-low-gain fitting. במקביל פורסם מודול NAL-NL3 MHL בדיוק לאוכלוסייה הזו.",
+          "url": "https://doi.org/10.1080/14992027.2026.2668497",
+          "link_type": "abstract"
+        }
+      ]
+    },
+    {
+      "id": "cognition",
+      "title": "שמיעה וקוגניציה",
+      "articles": [
+        {
+          "title_he": "האם מכשיר שמיעה משפר קוגניציה? המחקרים המבוקרים אומרים: לא בהכרח",
+          "title_en": "Effects of Hearing Intervention on Cognitive Function in Patients with Presbycusis: A Systematic Review and Meta-Analysis",
+          "journal": "Audiology Research",
+          "date": "אפריל 2026",
+          "study_type": "סקירה שיטתית ומטה-אנליזה",
+          "significance": "not_significant",
+          "summary": "המטה-אנליזה כללה מחקרים על מכשירי שמיעה ועל שתלים בקרב מבוגרים עם presbycusis. בהשוואת לפני-אחרי בלי קבוצת ביקורת נמצא שיפור קטן אך מובהק במבחנים קוגניטיביים. אבל במחקרים שכללו קבוצת ביקורת לא מטופלת, היתרון הקוגניטיבי לא היה מובהק. החוקרים מסכמים שהראיות המבוקרות הנוכחיות לא תומכות בטענה שטיפול בשמיעה משמר או משפר קוגניציה.",
+          "clinic": "הימנעו מלהבטיח למטופלים שהמכשיר \"ימנע דמנציה\". נכון יותר להציג אותו כטיפול בגורם סיכון, שתועלתו העיקרית היא תקשורת ואיכות חיים.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214493/",
+          "link_type": "full_text",
+          "flags": [
+            "lower_tier_journal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peds",
+      "title": "ילדים ושמיעה",
+      "articles": [
+        {
+          "title_he": "מכשירי שמיעה מפחיתים listening effort אצל ילדים, אבל רק ברעש",
+          "title_en": "Hearing Aids Can Reduce Listening Effort in School-Age Children Who Are Hard of Hearing",
+          "journal": "Ear and Hearing",
+          "date": "יולי 2026",
+          "study_type": "מחקר ניסויי, dual-task",
+          "significance": "mixed",
+          "summary": "33 ילדים בגילאי בית ספר חזרו על משפטים בשקט וברעש, עם המכשירים ובלעדיהם, ובמקביל ביצעו משימת תגובה ויזואלית (dual-task). ברעש, ה-dual-task cost היה נמוך באופן מובהק עם המכשירים, כלומר המאמץ פחת. בשקט לא נמצא הבדל במדד ההתנהגותי, אבל הילדים דיווחו על פחות מאמץ עם המכשירים. זה המחקר הראשון שמראה שמכשירי שמיעה מפחיתים listening effort ברעש בגיל בית ספר.",
+          "clinic": "טיעון חזק להורים ולמורים בעד שימוש עקבי בכיתה. התועלת של המכשיר היא לא רק \"לשמוע יותר\", אלא גם להתעייף פחות.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760573/",
+          "link_type": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "implants",
+      "title": "שתלים ומכשירים מושתלים",
+      "articles": [
+        {
+          "title_he": "ירידה אסימטרית: לא להמשיך לחכות עם מכשיר חדש, להפנות לשתל",
+          "title_en": "Benefits of cochlear implant and hearing aid in a bimodal solution compared to optimally fitted new hearing aids in patients with asymmetric hearing loss: a randomised controlled trial",
+          "journal": "International Journal of Audiology",
+          "date": "מרץ 2026",
+          "study_type": "RCT",
+          "significance": "significant",
+          "summary": "המחקר כלל מועמדים לשתל עם ירידה אסימטרית. הם הותאמו מחדש עם מכשירי שמיעה חדשים ואופטימליים, ואז חולקו אקראית לשתל (bimodal) או להמשך שימוש במכשירים. מכשירים חדשים לא שיפרו דבר לעומת הישנים, אפילו אחרי חודש. לעומת זאת, הפתרון ה-bimodal שיפר באופן מובהק וגדול את ההבנה ברעש ובשקט ואת ה-SSQ. המסקנה: אין טעם להאריך ניסיון עם מכשירים מעבר לחודש של הסתגלות.",
+          "clinic": "במטופל שעומד בקריטריונים לשתל באוזן אחת, \"עוד ניסיון עם מכשיר טוב יותר\" לא מחליף הפניה. כדאי להפנות מוקדם.",
+          "url": "https://doi.org/10.1080/14992027.2026.2639584",
+          "link_type": "abstract"
+        }
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "title": "טינטון",
+      "articles": [
+        {
+          "title_he": "Notch therapy או הגברה מוגברת בתדר הטינטון? הגברה רגילה מנצחת",
+          "title_en": "Conventional hearing aid amplification, notch therapy, or increased gain at tinnitus pitch: a randomised controlled multicentre study",
+          "journal": "International Journal of Audiology",
+          "date": "ינואר 2026",
+          "study_type": "RCT רב-מרכזי",
+          "significance": "mixed",
+          "summary": "108 מבוגרים עם טינטון כרוני חולקו אקראית לשלוש קבוצות: הגברה קונבנציונלית מאומתת, gain מוגבר בתדר הטינטון, או Notch therapy, כלומר ביטול ה-gain בתדר הטינטון. המעקב נמשך שנה. ה-distress מהטינטון ירד באופן מובהק בכל שלוש הקבוצות, ללא הבדל מובהק ביניהן. אבל קבוצת ההגברה הקונבנציונלית השיגה תועלת מובהקת גדולה יותר בהבנת דיבור.",
+          "clinic": "אין צורך בתוכנות טינטון \"מיוחדות\". התאמה רגילה, מאומתת ב-REM, נותנת את אותה הקלה בטינטון ועוד הבנת דיבור טובה יותר.",
+          "url": "https://doi.org/10.1080/14992027.2025.2544152",
+          "link_type": "abstract"
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "title": "פריצות דרך במחקר",
+      "articles": [
+        {
+          "title_he": "ריפוי גנטי לחירשות: Otoferlin כבר במרפאה",
+          "title_en": "Gene Therapy for Infants and Children With Otoferlin-Related Auditory Neuropathy Spectrum Disorder",
+          "journal": "Ear and Hearing",
+          "date": "יולי 2026",
+          "study_type": "סקירה",
+          "significance": "qualitative",
+          "summary": "אחרי עשורים של מחקר ב-hair cell regeneration, ריפוי גנטי הוא הטיפול הראשון שהצליח לרפא ירידת שמיעה, בינתיים רק ב-ANSD שנגרם ממוטציה ב-OTOF. התוצאות המוקדמות בילדים מבטיחות מאוד. הסקירה מדגישה שבדיקה גנטית היא המפתח לזיהוי מועמדים, ושצריך להרחיב את הגישה אליה. עדיין לא ידוע אם ההצלחה תשוכפל בסוגים אחרים של חירשות גנטית.",
+          "clinic": "בילד עם ANSD, הפנייה לבירור גנטי הופכת לחשובה מתמיד. ייתכן שזה כבר מועמד לטיפול ולא רק לשתל.",
+          "url": "https://doi.org/10.1097/AUD.0000000000001773",
+          "link_type": "abstract"
+        }
+      ]
+    }
+  ],
+  "window_start": "2025-12-01",
+  "window_end": "2026-11-28",
+  "published": "2026-12-15"
+}

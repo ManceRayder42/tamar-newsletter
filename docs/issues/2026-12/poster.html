@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1080px; height:1350px; overflow:hidden; }
+  body { font-family:Heebo, Arial, sans-serif; background:#F4F1EE; color:#1A1A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; }
+  .diamond { position:absolute; width:900px; height:900px; background:#E30613; transform:rotate(45deg);
+             top:-560px; left:-450px; border-radius:60px; }
+  .waves { position:absolute; top:110px; left:60px; transform:scale(.8); transform-origin:top left; }
+  .logo { position:absolute; top:70px; right:80px; width:150px; background:#fff; padding:18px; border-radius:24px;
+           box-shadow:0 10px 30px rgba(0,0,0,.08); }
+  .logo img { width:100%; display:block; }
+  .main { position:absolute; top:370px; right:80px; left:80px; }
+  .kicker { font-size:34px; font-weight:700; color:#E30613; }
+  h1 { font-size:190px; line-height:1; font-weight:900; letter-spacing:-4px; margin:6px 0 10px; }
+  .tag { font-size:38px; font-weight:600; color:#5F6368; }
+  ul { list-style:none; margin-top:48px; }
+  li { display:flex; gap:22px; align-items:flex-start; font-size:38px; line-height:1.3; font-weight:600; margin-bottom:26px; }
+  .dot { flex:none; width:22px; height:22px; background:#E30613; transform:rotate(45deg); margin-top:16px; border-radius:3px; }
+  .cta { position:absolute; bottom:80px; right:80px; left:80px; background:#1A1A1A; color:#fff; border-radius:28px;
+          padding:34px 44px; display:flex; justify-content:space-between; align-items:center; }
+  .cta b { font-size:44px; font-weight:800; }
+  .cta span { font-size:30px; color:#ddd; }
+  .arrow { width:84px; height:84px; border-radius:50%; background:#E30613; display:flex; align-items:center; justify-content:center;
+            font-size:52px; font-weight:800; color:#fff; }
+</style></head>
+<body><div class="canvas">
+  <div class="diamond"></div>
+  <svg class="waves" width="260" height="140" viewBox="0 0 260 140" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round">
+    <path d="M10 70 Q 40 10 70 70 T 130 70 T 190 70 T 250 70" opacity=".95"/>
+    <path d="M10 110 Q 40 60 70 110 T 130 110 T 190 110 T 250 110" opacity=".55"/>
+  </svg>
+  <div class="logo"><img src="../../assets/logo.png" alt=""></div>
+  <div class="main">
+    <div class="kicker">גיליון 1 · דצמבר 2026</div>
+    <h1>תדר</h1>
+    <div class="tag">סקירת מחקר עדכנית לצוותי מכשירי השמיעה</div>
+    <ul><li><span class="dot"></span><span>NAL-NL3: דור חדש של נוסחת ההתאמה</span></li><li><span class="dot"></span><span>חוסר gain בהיי-אנד פוגע בתועלת המדווחת</span></li><li><span class="dot"></span><span>Notch therapy לטינטון? הגברה רגילה מנצחת</span></li></ul>
+  </div>
+  <div class="cta">
+    <div><b>15 מחקרים חדשים, בעברית</b><br><span>עם שורה לקליניקה לכל מאמר</span></div>
+    <div class="arrow">←</div>
+  </div>
+</div></body></html>
