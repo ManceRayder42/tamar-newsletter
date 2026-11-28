@@ -1,4 +1,4 @@
-# תדר – Optical Center audiology research newsletter
+# Newsletter צוות שמיעה Optical Center – audiology research newsletter
 
 Periodic Hebrew research digest for Optical Center's speech-language clinicians who specialise in hearing aids.
 Published as a static page (GitHub Pages, `docs/`) and shared in a WhatsApp group as a poster image + link.

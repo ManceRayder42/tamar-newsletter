@@ -150,7 +150,7 @@ def build_page(issue, slug):
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
       <td style="vertical-align:middle;">
         <div style="font-size:13px;font-weight:600;color:{RED};letter-spacing:0.5px;">גיליון {e(issue["issue_number"])} · {e(issue["date_label"])}</div>
-        <div style="font-size:40px;line-height:46px;font-weight:800;color:{INK};margin:4px 0 2px 0;">{e(brand["name"])}</div>
+        <div style="font-size:30px;line-height:38px;font-weight:800;color:{INK};margin:4px 0 4px 0;">{e(brand["name"])}</div>
         <div style="font-size:15px;color:{MUTED};">{e(brand["tagline"])}</div>
       </td>
       <td width="84" style="vertical-align:middle;text-align:left;">
@@ -208,7 +208,8 @@ def build_poster(issue):
   .logo img {{ width:100%; display:block; }}
   .main {{ position:absolute; top:370px; right:80px; left:80px; }}
   .kicker {{ font-size:34px; font-weight:700; color:{RED}; }}
-  h1 {{ font-size:190px; line-height:1; font-weight:900; letter-spacing:-4px; margin:6px 0 10px; }}
+  h1 {{ font-size:96px; line-height:1.05; font-weight:900; letter-spacing:-2px; margin:10px 0 18px; }}
+  h1 .en {{ color:{RED}; }}
   .tag {{ font-size:38px; font-weight:600; color:{MUTED}; }}
   ul {{ list-style:none; margin-top:48px; }}
   li {{ display:flex; gap:22px; align-items:flex-start; font-size:38px; line-height:1.3; font-weight:600; margin-bottom:26px; }}
@@ -229,7 +230,7 @@ def build_poster(issue):
   <div class="logo"><img src="../../assets/logo.png" alt=""></div>
   <div class="main">
     <div class="kicker">גיליון {e(issue["issue_number"])} · {e(issue["date_label"])}</div>
-    <h1>{e(brand["name"])}</h1>
+    <h1>Newsletter<br>צוות שמיעה<br><span class="en">Optical Center</span></h1>
     <div class="tag">{e(brand["tagline"])}</div>
     <ul>{highlights}</ul>
   </div>

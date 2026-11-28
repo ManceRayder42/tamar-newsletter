@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "תדר",
+    "name": "Newsletter צוות שמיעה Optical Center",
     "tagline": "סקירת מחקר עדכנית לצוותי מכשירי השמיעה",
     "site_url": "https://mancerayder42.github.io/tamar-newsletter"
   },
@@ -26,35 +26,118 @@
     "language": "Hebrew; keep professional terms in English without translating (e.g. REM, SNR, OVP, NAL-NL2, DSL, CI).",
     "statistics": "Never quote numbers (p, effect sizes, %). Say whether findings were significant / not significant and describe the statistics qualitatively.",
     "tone": "Technical, for speech-language clinicians specializing in hearing aids.",
-    "per_article": ["title_he", "title_en", "journal+date", "study_type", "significance", "summary (4 sentences)", "clinic line: מה זה אומר לקליניקה", "link (full text if open, else abstract)"]
+    "per_article": [
+      "title_he",
+      "title_en",
+      "journal+date",
+      "study_type",
+      "significance",
+      "summary (4 sentences)",
+      "clinic line: מה זה אומר לקליניקה",
+      "link (full text if open, else abstract)"
+    ]
   },
   "sources": {
-    "search_order": ["PubMed (E-utilities)", "Google Scholar for anything missing / open-access full text", "Journal websites"],
+    "search_order": [
+      "PubMed (E-utilities)",
+      "Google Scholar for anything missing / open-access full text",
+      "Journal websites"
+    ],
     "tier_1": [
-      {"name": "Ear and Hearing", "pubmed_ta": "Ear Hear", "rank": "Q1"},
-      {"name": "Trends in Hearing", "pubmed_ta": "Trends Hear", "rank": "Q1"},
-      {"name": "International Journal of Audiology", "pubmed_ta": "Int J Audiol", "rank": "Q1-Q2"},
-      {"name": "Journal of Speech, Language, and Hearing Research", "pubmed_ta": "J Speech Lang Hear Res", "rank": "Q1"},
-      {"name": "American Journal of Audiology", "pubmed_ta": "Am J Audiol", "rank": "Q2"}
+      {
+        "name": "Ear and Hearing",
+        "pubmed_ta": "Ear Hear",
+        "rank": "Q1"
+      },
+      {
+        "name": "Trends in Hearing",
+        "pubmed_ta": "Trends Hear",
+        "rank": "Q1"
+      },
+      {
+        "name": "International Journal of Audiology",
+        "pubmed_ta": "Int J Audiol",
+        "rank": "Q1-Q2"
+      },
+      {
+        "name": "Journal of Speech, Language, and Hearing Research",
+        "pubmed_ta": "J Speech Lang Hear Res",
+        "rank": "Q1"
+      },
+      {
+        "name": "American Journal of Audiology",
+        "pubmed_ta": "Am J Audiol",
+        "rank": "Q2"
+      }
     ],
     "tier_2": [
-      {"name": "American Journal of Speech-Language Pathology", "pubmed_ta": "Am J Speech Lang Pathol"},
-      {"name": "Language, Speech, and Hearing Services in Schools", "pubmed_ta": "Lang Speech Hear Serv Sch"},
-      {"name": "Audiology Research", "pubmed_ta": "Audiol Res"},
-      {"name": "Speech, Language and Hearing", "pubmed_ta": "Speech Lang Hear"},
-      {"name": "Perspectives of the ASHA Special Interest Groups", "pubmed_ta": "Perspect ASHA Spec Interest Groups"},
-      {"name": "Contemporary Issues in Communication Science and Disorders", "pubmed_ta": null}
+      {
+        "name": "American Journal of Speech-Language Pathology",
+        "pubmed_ta": "Am J Speech Lang Pathol"
+      },
+      {
+        "name": "Language, Speech, and Hearing Services in Schools",
+        "pubmed_ta": "Lang Speech Hear Serv Sch"
+      },
+      {
+        "name": "Audiology Research",
+        "pubmed_ta": "Audiol Res"
+      },
+      {
+        "name": "Speech, Language and Hearing",
+        "pubmed_ta": "Speech Lang Hear"
+      },
+      {
+        "name": "Perspectives of the ASHA Special Interest Groups",
+        "pubmed_ta": "Perspect ASHA Spec Interest Groups"
+      },
+      {
+        "name": "Contemporary Issues in Communication Science and Disorders",
+        "pubmed_ta": null
+      }
     ],
     "note": "Journal list taken from the user's NotebookLM notebook 'Leading Journals and Trends in Hearing Science Research'. Anything from outside these lists gets the lower_tier_journal flag unless it is a clearly top-tier venue (e.g. JAMA, Lancet), in which case say so."
   },
   "topics": [
-    {"id": "fitting", "title": "התאמה ואימות (Fitting & Verification)", "scope": "prescriptive targets, REM, fitting protocols, occlusion, OVP, acoustic coupling, self-fitting"},
-    {"id": "tech", "title": "טכנולוגיה ועיבוד אותות", "scope": "directionality, noise reduction, AI/DNN denoising, streaming, OTC, hearables, battery, feedback"},
-    {"id": "cognition", "title": "שמיעה, קוגניציה והזדקנות", "scope": "dementia, cognitive load, listening effort, falls, social isolation, ageing"},
-    {"id": "outcomes", "title": "תוצאות, שימוש ושביעות רצון", "scope": "adoption, datalogging use time, satisfaction, counselling, tele-audiology, rehab"},
-    {"id": "peds", "title": "ילדים ושמיעה", "scope": "paediatric amplification, language outcomes, school, mild/unilateral loss"},
-    {"id": "implants", "title": "שתלים ומכשירים מושתלים", "scope": "CI candidacy, bimodal, EAS, bone conduction, hybrid"},
-    {"id": "tinnitus", "title": "טינטון והיפראקוזיס", "scope": "tinnitus management with amplification, sound therapy, hyperacusis"},
-    {"id": "frontier", "title": "פריצות דרך במחקר הבסיסי", "scope": "only groundbreaking basic/animal science: hair-cell regeneration, gene therapy, hidden hearing loss"}
+    {
+      "id": "fitting",
+      "title": "התאמה ואימות (Fitting & Verification)",
+      "scope": "prescriptive targets, REM, fitting protocols, occlusion, OVP, acoustic coupling, self-fitting"
+    },
+    {
+      "id": "tech",
+      "title": "טכנולוגיה ועיבוד אותות",
+      "scope": "directionality, noise reduction, AI/DNN denoising, streaming, OTC, hearables, battery, feedback"
+    },
+    {
+      "id": "cognition",
+      "title": "שמיעה, קוגניציה והזדקנות",
+      "scope": "dementia, cognitive load, listening effort, falls, social isolation, ageing"
+    },
+    {
+      "id": "outcomes",
+      "title": "תוצאות, שימוש ושביעות רצון",
+      "scope": "adoption, datalogging use time, satisfaction, counselling, tele-audiology, rehab"
+    },
+    {
+      "id": "peds",
+      "title": "ילדים ושמיעה",
+      "scope": "paediatric amplification, language outcomes, school, mild/unilateral loss"
+    },
+    {
+      "id": "implants",
+      "title": "שתלים ומכשירים מושתלים",
+      "scope": "CI candidacy, bimodal, EAS, bone conduction, hybrid"
+    },
+    {
+      "id": "tinnitus",
+      "title": "טינטון והיפראקוזיס",
+      "scope": "tinnitus management with amplification, sound therapy, hyperacusis"
+    },
+    {
+      "id": "frontier",
+      "title": "פריצות דרך במחקר הבסיסי",
+      "scope": "only groundbreaking basic/animal science: hair-cell regeneration, gene therapy, hidden hearing loss"
+    }
   ]
 }
