@@ -230,7 +230,7 @@ def build_poster(issue):
   <div class="logo"><img src="../../assets/logo.png" alt=""></div>
   <div class="main">
     <div class="kicker">גיליון {e(issue["issue_number"])} · {e(issue["date_label"])}</div>
-    <h1>Newsletter<br>צוות שמיעה<br><span class="en">Optical Center</span></h1>
+    <h1>ניוזלטר<br>צוות אודיו<br><span class="en">אופטיקל סנטר</span></h1>
     <div class="tag">{e(brand["tagline"])}</div>
     <ul>{highlights}</ul>
   </div>

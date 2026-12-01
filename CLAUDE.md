@@ -1,4 +1,4 @@
-# Newsletter צוות שמיעה Optical Center – audiology research newsletter
+# ניוזלטר צוות אודיו אופטיקל סנטר – audiology research newsletter
 
 Periodic Hebrew research digest for Optical Center's speech-language clinicians who specialise in hearing aids.
 Published as a static page (GitHub Pages, `docs/`) and shared in a WhatsApp group as a poster image + link.
@@ -23,7 +23,7 @@ Each new issue covers from the day after the previous issue's window end until t
 6. For each article write, in Hebrew:
    - `title_he` (short, catchy), `title_en` (original), `journal`, `date` (Hebrew month + year), `study_type`
    - `significance`: `significant` | `not_significant` | `mixed` | `qualitative`
-   - `summary`: **exactly ~4 sentences**, technical, professional terms left in English (REM, SNR, OVP, NAL-NL2, DSL, CI…). **Never quote statistics** (no p-values, effect sizes, percentages, dB improvements); say whether results were significant and describe magnitude in words.
+   - `summary`: **~5 sentences**, technical, professional terms left in English (REM, SNR, OVP, NAL-NL2, DSL, CI…). **Never quote statistics** (no p-values, effect sizes, percentages, dB improvements); say whether results were significant and describe magnitude in words.
    - `clinic`: one line – "מה זה אומר לקליניקה".
    - `url` + `link_type`: full text (`full_text`, prefer PMC or open-access DOI) if available, else the abstract (`abstract`, DOI or PubMed).
    - `flags` as needed.

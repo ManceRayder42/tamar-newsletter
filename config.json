@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Newsletter צוות שמיעה Optical Center",
+    "name": "ניוזלטר צוות אודיו אופטיקל סנטר",
     "tagline": "סקירת מחקר עדכנית לצוותי מכשירי השמיעה",
     "site_url": "https://mancerayder42.github.io/tamar-newsletter"
   },
@@ -12,7 +12,7 @@
   "selection": {
     "articles_min": 8,
     "articles_max": 15,
-    "summary_sentences": 4,
+    "summary_sentences": 5,
     "basic_science_rule": "Animal / basic-physiology studies only if findings are explicitly framed as groundbreaking or highly significant.",
     "flag_rules": {
       "lower_tier_journal": "Article is from a journal not in tier_1/tier_2, a predatory/low-impact venue, or a trade magazine.",
@@ -32,7 +32,7 @@
       "journal+date",
       "study_type",
       "significance",
-      "summary (4 sentences)",
+      "summary (5 sentences)",
       "clinic line: מה זה אומר לקליניקה",
       "link (full text if open, else abstract)"
     ]
